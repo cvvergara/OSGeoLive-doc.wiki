@@ -1,3 +1,3 @@
 Welcome to the OSGeoLive-doc wiki!
-
-[[errors]]
+- [[v11 translation administration]]
+- [[errors]]
