@@ -1,7 +1,7 @@
 
 
-- [[ Overview | #overview]]
-- [[Quickstart| #quickstart]]
+- [Overview](#overview)
+- [Quickstart](#quickstart)
 
 ## Overview
 
