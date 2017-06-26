@@ -1,4 +1,4 @@
-Welcome to the OSGeoLive-doc wiki!
+Welcome to Vicky's OSGeoLive-doc wiki!
 
 ## Links
 
@@ -10,6 +10,7 @@ Schedule | https://docs.google.com/spreadsheets/d/1kO6zzmLFfprZGgp5x7Sjwi-EVN6NT
 IRC | irc://irc.freenode.net/#osgeolive
 Issue tracker | https://trac.osgeo.org/osgeo/query?group=status&component=LiveDVD&order=priority
 Nightly build | https://launchpad.net/~osgeolive/+archive/ubuntu/nightly/+packages
+OSGeo Live Wiki | https://wiki.osgeo.org/wiki/Live_GIS_Disc
 
 
 - [[v11 translation administration]]
