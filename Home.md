@@ -10,6 +10,7 @@ Schedule | https://docs.google.com/spreadsheets/d/1kO6zzmLFfprZGgp5x7Sjwi-EVN6NT
 IRC | irc://irc.freenode.net/#osgeolive
 Issue tracker | https://trac.osgeo.org/osgeo/query?group=status&component=LiveDVD&order=priority
 Nightly build | https://launchpad.net/~osgeolive/+archive/ubuntu/nightly/+packages
+Nightly build | http://aiolos.survey.ntua.gr/gisvm/dev/
 OSGeo Live Wiki | https://wiki.osgeo.org/wiki/Live_GIS_Disc
 
 
