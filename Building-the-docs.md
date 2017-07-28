@@ -51,4 +51,7 @@ To build, you sphinx 1.1 and above:
 
 If not a warning will be displayed.
 
+### Debugging
+There is 2 versions: regular and verbose.
+
 ## Main workflow
