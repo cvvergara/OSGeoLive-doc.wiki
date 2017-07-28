@@ -84,6 +84,11 @@ There is several option available to the build:
 * HTMLHELP 
 * LATEX
 
+### Available options
+Available options can be see with the command:
+
+`cmake -L ..`
+
 ## Main workflow
 * make the build diretory `mkdir build`
 
