@@ -97,7 +97,10 @@ As for now the supported languages are:
 * "ru"
 
 By default, english ("en") will be always built.
--DFR=ON -DES=ON  
+
+To use a specific language, use the cmake flag `-D<Language code>=ON -D<another language code>=ON`
+
+You can pass no language flag (building only english) or as many flag as there is supported languages (and built all of them).
 
 ### Available options
 Available options can be see with the command:
