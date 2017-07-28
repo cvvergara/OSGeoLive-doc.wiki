@@ -54,4 +54,12 @@ If not a warning will be displayed.
 ### Debugging
 There is 2 versions: regular and verbose.
 
+The first one can be called with this flag: `-DOSGeoLiveDoc_DEBUG=ON`
+
+For example: `cmake -DHTML=ON -DES=ON -DOSGeoLiveDoc_DEBUG=ON ..`
+
+The verbose debug is called with this flag: `-DOSGeoLiveDoc_VERBOSE_DEBUG=ON`
+
+For example: `cmake -DHTML=ON -DES=ON -DOSGeoLiveDoc_VERBOSE_DEBUG=ON ..`
+
 ## Main workflow
