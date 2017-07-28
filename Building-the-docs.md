@@ -23,6 +23,17 @@ CMake configuration is in CMakeLists.txt. CMake says how the build is made.
 
 This file allows to set a few things:
 
+### Checking CMake version
+`cmake_minimum_required(VERSION 2.8 FATAL_ERROR)`
+
+### Checking build folder
+```{bash}
+if ( ${CMAKE_SOURCE_DIR} STREQUAL ${CMAKE_BINARY_DIR} )
+    message(FATAL_ERROR "In-source builds not allowed.
+    Please make a new directory (called a build directory) and run CMake from there.
+    You may need to remove CMakeCache.txt." )
+endif()
+```
 ### Changing the version number
 
 `set(OSGeoLiveDoc_VERSION_MAJOR "12")`
