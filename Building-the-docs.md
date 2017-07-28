@@ -17,4 +17,8 @@ Take info from:
 
 ## Build commands
 
+### CMake
+CMake is use to build the repository instead of simply make.
+CMake configuration is in CMakeLists.txt 
+
 ## Main workflow
