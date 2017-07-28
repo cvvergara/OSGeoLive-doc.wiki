@@ -26,8 +26,15 @@ This file allows to set a few things:
 ### Changing the version number
 
 `set(OSGeoLiveDoc_VERSION_MAJOR "12")`
+
 `set(OSGeoLiveDoc_VERSION_MINOR "0")`
+
 `set(OSGeoLiveDoc_VERSION_PATCH "0")`
+
 `set(OSGeoLiveDoc_VERSION_DEV "-dev")`
+
+### Checking the sphinx version
+To build, you sphinx 1.1 and above:
+`set(SPHINX_MINIMUM_VERSION "1.1")`
 
 ## Main workflow
