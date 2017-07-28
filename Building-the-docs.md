@@ -10,6 +10,7 @@ Take info from:
 * sphinx
 * CMake
 * git
+* perl
 
 ## Preparing the repository
 ### cloning the repository
@@ -17,6 +18,7 @@ Take info from:
 
 ## Build commands
 ### Choosing language
+
 By default, english is made, that way it will be always made. You can add laguages easily with the flag `-D<Language code>=ON`
 
 For example, to get spanish:
@@ -57,6 +59,9 @@ To build, you sphinx 1.1 and above:
 
 If not a warning will be displayed.
 
+### Checking Perl
+Perl is needed at some point
+
 ### Debugging
 There is 2 versions: regular and verbose.
 
@@ -67,5 +72,16 @@ For example: `cmake -DHTML=ON -DES=ON -DOSGeoLiveDoc_DEBUG=ON ..`
 The verbose debug is called with this flag: `-DOSGeoLiveDoc_VERBOSE_DEBUG=ON`
 
 For example: `cmake -DHTML=ON -DES=ON -DOSGeoLiveDoc_VERBOSE_DEBUG=ON ..`
+
+### Building options
+There is several option available to the build:
+
+* HTML 
+* DIRHTML 
+* SINGLEHTML 
+* PICKLE 
+* JSON 
+* HTMLHELP 
+* LATEX
 
 ## Main workflow
