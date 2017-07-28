@@ -16,6 +16,12 @@ Take info from:
 ### branching
 
 ## Build commands
+### Choosing language
+By default, english is made, that way it will be always made. You can add laguages easily with the flag `-D<Language code>=ON`
+
+For example, to get spanish:
+
+`cmake -DHTML=ON -DES=ON`
 
 ### CMake
 CMake is use to build the repository instead of simply make.
