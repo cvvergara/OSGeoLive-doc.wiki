@@ -84,6 +84,21 @@ There is several option available to the build:
 * HTMLHELP 
 * LATEX
 
+### Languages option
+As for now the supported languages are:
+* "ca"  
+* "de"  
+* "es"  
+* "fr"  
+* "it"  
+* "ja"  
+* "ko"  
+* "pl"  
+* "ru"
+
+By default, english ("en") will be always built.
+-DFR=ON -DES=ON  
+
 ### Available options
 Available options can be see with the command:
 
