@@ -35,6 +35,9 @@ This file allows to set a few things:
 
 ### Checking the sphinx version
 To build, you sphinx 1.1 and above:
+
 `set(SPHINX_MINIMUM_VERSION "1.1")`
+
+If not a warning will be displayed.
 
 ## Main workflow
