@@ -21,10 +21,13 @@ Take info from:
 CMake is use to build the repository instead of simply make.
 CMake configuration is in CMakeLists.txt. CMake says how the build is made.
 
+This file allows to set a few things:
+
 ### Changing the version number
 
-`set(OSGeoLiveDoc_VERSION_MAJOR "12")
-set(OSGeoLiveDoc_VERSION_MINOR "0")
-set(OSGeoLiveDoc_VERSION_PATCH "0")
-set(OSGeoLiveDoc_VERSION_DEV "-dev")`
+`set(OSGeoLiveDoc_VERSION_MAJOR "12")`
+`set(OSGeoLiveDoc_VERSION_MINOR "0")`
+`set(OSGeoLiveDoc_VERSION_PATCH "0")`
+`set(OSGeoLiveDoc_VERSION_DEV "-dev")`
+
 ## Main workflow
