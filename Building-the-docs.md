@@ -85,3 +85,16 @@ There is several option available to the build:
 * LATEX
 
 ## Main workflow
+* make the build diretory `mkdir build`
+
+* get into build/: `cd build/`
+
+### Prepare the build with CMake
+With `cmake -D<build option>=ON  ..` with the option in uppercase:
+
+`cmake -DSINGLEHTML=ON  ..`
+
+### make the build
+`make <option>` with option in lowercase:
+
+`make singlehtml`
