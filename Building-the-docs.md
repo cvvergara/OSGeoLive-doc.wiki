@@ -1,5 +1,5 @@
 
-here put examples on how to build the docs
+Here put examples on how to build the docs
 Take info from:
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-07-27.log
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-07-28.log
@@ -21,7 +21,7 @@ Take info from:
 ## Build commands
 ### Choosing language
 
-By default, english is made, that way it will be always made. You can add laguages easily with the flag `-D<Language code>=ON`
+By default, english is made, that way it will be always made. You can add languages easily with the flag `-D<Language code>=ON`
 
 For example, to get spanish:
 
@@ -78,13 +78,13 @@ For example: `cmake -DHTML=ON -DES=ON -DOSGeoLiveDoc_VERBOSE_DEBUG=ON ..`
 ### Building options
 There is several option available to the build:
 
-* HTML 
-* DIRHTML 
-* SINGLEHTML 
+* HTML (plain HTML)
+* DIRHTML (HTML pages with internal links not working)
+* SINGLEHTML (All the docs in a single html page)
 * PICKLE 
 * JSON 
 * HTMLHELP 
-* LATEX
+* LATEX (LaTeX format, used to generate pdfs)
 
 ### Languages option
 As for now the supported languages are:
@@ -100,7 +100,7 @@ As for now the supported languages are:
 
 By default, english ("en") will be always built.
 
-To use a specific language, use the cmake flag `-D<Language code>=ON -D<another language code>=ON`
+To use a specific language, use the cmake flag `-D<language code>=ON -D<another language code>=ON`
 
 You can pass no language flag (building only english) or as many flag as there is supported languages (and built all of them).
 
@@ -110,7 +110,7 @@ Available options can be see with the command:
 `cmake -L ..`
 
 ## Main workflow
-* make the build diretory `mkdir build`
+* make the build directory `mkdir build`
 
 * get into build/: `cd build/`
 
