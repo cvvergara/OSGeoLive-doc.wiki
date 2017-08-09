@@ -97,6 +97,7 @@ As for now the supported languages are:
 * "ko"  
 * "pl"  
 * "ru"
+* "hu", "el", "id" and "zh" are not available yet (bug fixe in progress)
 
 By default, english ("en") will be always built.
 
