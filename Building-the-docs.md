@@ -137,9 +137,18 @@ Sphinx generates the po files used by transifex.
 Sphinx needs locales, english is set by default. Other locales are generated from the languages
 in `OSGeoLiveDoc_SUPPORTED_LANGUAGES`
 
-## adding a new language:
+# adding a new language:
 Add the 2 letters code in `set(OSGeoLiveDoc_SUPPORTED_LANGUAGES "ca"  "de"  "es"  "fr"  "it"  "ja"  "ko"  "pl"  "ru")`
 
 Then add a new `INSERT_INTO_MAP` command to add the language to the lang bar. For example:
 
 `INSERT_INTO_MAP("fr" "Français")`
+
+# Projects management
+
+Projects are loaded from the `projects_info.csv` file. It is the main entry point.
+
+It is manually build from this file:
+
+https://docs.google.com/spreadsheets/d/1Dem6RYkokaX61N8VcomebtqZvcUP-OOt14jt6GPL2TY/edit#gid=2122109332
+
