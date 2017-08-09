@@ -148,7 +148,9 @@ Then add a new `INSERT_INTO_MAP` command to add the language to the lang bar. Fo
 
 Projects are loaded from the `projects_info.csv` file. It is the main entry point.
 
-It is manually build from this file:
+> Note: Actually, it is manually build from this file:
+>https://docs.google.com/spreadsheets/d/1Dem6RYkokaX61N8VcomebtqZvcUP-OOt14jt6GPL2TY/edit#gid=2122109332
 
-https://docs.google.com/spreadsheets/d/1Dem6RYkokaX61N8VcomebtqZvcUP-OOt14jt6GPL2TY/edit#gid=2122109332
+To add a project or update project version, modify the projects_csv file:
+https://github.com/<PATH TO FILE>/projects_info.csv
 
