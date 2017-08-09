@@ -107,6 +107,10 @@ You can pass no language flag (building only english) or as many flag as there i
 
 To build all languages you can use the flag `-DALL_LANG=ON`
 
+The option (`-DES=ON ...` or `-DALL_LANG=ON`) are kept in the `OSGeoLiveDoc_BUILD_LANGUAGES` variable,
+which is automatically filled.
+
+
 ### Available options
 Available options can be see with the command:
 
@@ -126,3 +130,16 @@ With `cmake -D<build option>=ON  ..` with the option in uppercase:
 `make <option>` with option in lowercase:
 
 `make singlehtml`
+
+# about Sphinx
+Sphinx generates the po files used by transifex.
+
+Sphinx needs locales, english is set by default. Other locales are generated from the languages
+in `OSGeoLiveDoc_SUPPORTED_LANGUAGES`
+
+## adding a new language:
+Add the 2 letters code in `set(OSGeoLiveDoc_SUPPORTED_LANGUAGES "ca"  "de"  "es"  "fr"  "it"  "ja"  "ko"  "pl"  "ru")`
+
+Then add a new `INSERT_INTO_MAP` command to add the language to the lang bar. For example:
+
+`INSERT_INTO_MAP("fr" "Français")`
