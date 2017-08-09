@@ -154,3 +154,7 @@ Projects are loaded from the `projects_info.csv` file. It is the main entry poin
 To add a project or update project version, modify the projects_csv file:
 https://github.com/<PATH TO FILE>/projects_info.csv
 
+Please indicate there is a quickstart or not, an overview or not, an openHub account or not, the version, if it is an OSGeo project, or community or none of those.
+
+Overviews will be generated with the data from `projects_info.csv`, and links to quickstarts will be added automaticly.
+
