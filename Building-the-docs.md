@@ -105,6 +105,8 @@ To use a specific language, use the cmake flag `-D<language code>=ON -D<another 
 
 You can pass no language flag (building only english) or as many flag as there is supported languages (and built all of them).
 
+To build all languages you can use the flag `-DALL_LANG=ON`
+
 ### Available options
 Available options can be see with the command:
 
