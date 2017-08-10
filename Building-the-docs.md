@@ -186,10 +186,13 @@ The for each line in the file, the ones starting with **#** are treated as comme
 
 This part only use the 5 first column. 
 
+## Group use
+
 For example, group "\\3", will get the project version, and will be cleaned with `STRIP`:
 
 `string(STRIP ${project_version} project_version)` will strip the blanks spaces at the beginning and the end of the string. So " 4.2.1 " will return "4.2.1" and "4.2.2 beta " -> "4.2.2 beta".
 
+### Debugging
 This treatment can be seen with the `-DOSGeoLiveDoc_VERBOSE_DEBUG=ON` flag. It will show something like that:
 
      -- Y    52nSOS  4.4.0   want_quickstart:Y   want_overview:Y
@@ -204,3 +207,11 @@ This treatment can be seen with the `-DOSGeoLiveDoc_VERBOSE_DEBUG=ON` flag. It w
 Active projects will get want_quickstart and want_overview set to Y; the retired projects will be set to N and won't be used for documentation.
 
 This process is always done, but won't be print unless the `-DOSGeoLiveDoc_VERBOSE_DEBUG=ON` flag is used.
+
+### Project version in conf.py
+
+For each line (so active and retired projects), a new python command will be generated for inserting in conf.py.
+
+`.. |version-${project_name}| replace:: ${project_version}\n"`
+
+For example, for the *4.4.0* release of the *52nSOS* project, the string will be `.. |version-52nSOS| replace:: 4.4.0`.
