@@ -185,7 +185,7 @@ For example, group "\\3", will get the project version, and will be cleaned with
 
 `string(STRIP ${project_version} project_version)` will strip the blanks spaces at the beginning and the end of the string. So " 4.2.1 " will return "4.2.1" and "4.2.2 beta " -> "4.2.2 beta".
 
-This treatment can be seen with the `-DOSGeoLiveDoc_VERBOSE_DEBUG=ON` flag. It will show womething like that:
+This treatment can be seen with the `-DOSGeoLiveDoc_VERBOSE_DEBUG=ON` flag. It will show something like that:
 
      -- Y    52nSOS  4.4.0   want_quickstart:Y   want_overview:Y
      -- Y    52nWPS  3.6.1   want_quickstart:Y   want_overview:Y
@@ -195,3 +195,5 @@ This treatment can be seen with the `-DOSGeoLiveDoc_VERBOSE_DEBUG=ON` flag. It w
      -- atlasstyler is not for documentation
      -- N    cartaro     retired     want_quickstart:N   want_overview:N
      -- cartaro is not for documentation
+
+Active projects will get want_quickstart and want_overview set to Y; the retired projects will be set to N and won't be used for documentation.
