@@ -233,6 +233,17 @@ Standards are builded with this set of commandes:
         "csw"  "gml"  "sld"  "wcs"  "wms"
         "fe"   "kml"  "sensorml"  "sos"  "wfs"  "wps"
         )
+# Other settings
+There is several files that is need for the build, they are copied with the command `configure_file()`
+
+* settings.py
+* licences.csv
+* contributors.csv
+* translators.csv
+
+For example, `configure_file("settings.py" "settings.py")` will copy *settings.py* and **substitute** the variables defined in the cmake. Which is very handy.
+
+The csv files are copied but are not modified. They'll be loaded later in the html file with an another process.
 
 # Comments in CMake
 There is no comments in CMake, but there is a way to have code that won't be executed.
