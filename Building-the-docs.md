@@ -170,8 +170,8 @@ So `(.*)\\|` has to be repeated 9 times. If a column is added in projects_info.c
 
 Quick explanation of the regex:
 
-    ^ <---  begining of line
+    ^ <---  beginning of line
     (.*)  <---- any character = "."   any number of times = "*"  grouped "("  ")"
     \\|  <--- code for vertical line "|"
 
-The for each line in the file, the comment starting with **#** are comments
+The for each line in the file, the ones starting with **#** are treated as comments. Comments will be ignored and the  whole line replaced by a `#`.
