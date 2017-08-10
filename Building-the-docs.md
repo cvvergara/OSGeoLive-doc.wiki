@@ -225,3 +225,18 @@ This code add the project name to lists for quickstart and overviews, if a Y is 
     if ("${want_overview}" MATCHES "Y")
         list(APPEND OSGeoLiveDoc_OVERVIEW "${project_name}")
     endif()
+
+# Standards
+Standards are builded with this set of commandes:
+
+    set(OSGeoLiveDoc_STANDARDS
+        "csw"  "gml"  "sld"  "wcs"  "wms"
+        "fe"   "kml"  "sensorml"  "sos"  "wfs"  "wps"
+        )
+
+# Comments in CMake
+There is no comments in CMake, but there is a way to have code that won't be executed.
+
+    if(FALSE)
+     <none executed code>
+    endif()
