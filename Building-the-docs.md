@@ -158,3 +158,16 @@ Please indicate there is a quickstart or not, an overview or not, an openHub acc
 
 Overviews will be generated with the data from `projects_info.csv`, and links to quickstarts will be added automaticly.
 
+`file(STRINGS projects_info.csv OSGeoLiveDoc_PROJECTS_VERSIONS_FILE)` opens the csv file 
+
+`set (OSGeoLiveDoc_PROJECTS_VERSIONS "")` is prepared to stock data from the file
+
+Data are extracted with a regular expression, which detecte the column, but has to know the cumber of columns. Currently the file has 9 columns.
+
+`set (OSGeoLiveDoc_CONFIGURATION_REGEXP "^(.*)\\|(.*)\\|(.*)\\|(.*)\\|(.*)\\|(.*)\\|(.*)\\|(.*)\\|(.*)")`
+
+So `(.*)\\|` has to be repeated 9 times. If a column is added in projects_info.csv, it is mandatory to add one more `(.*)\\|` in the regex to find the new column.
+
+    ^ <---  begining of line
+    (.*)  <---- any character = "."   any number of times = "*"  grouped "("  ")"
+    \\|  <--- code for vertical line "|"
