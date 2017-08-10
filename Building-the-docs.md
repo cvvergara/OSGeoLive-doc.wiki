@@ -168,6 +168,10 @@ Data are extracted with a regular expression, which detecte the column, but has 
 
 So `(.*)\\|` has to be repeated 9 times. If a column is added in projects_info.csv, it is mandatory to add one more `(.*)\\|` in the regex to find the new column.
 
+Quick explanation of the regex:
+
     ^ <---  begining of line
     (.*)  <---- any character = "."   any number of times = "*"  grouped "("  ")"
     \\|  <--- code for vertical line "|"
+
+The for each line in the file, the comment starting with **#** are comments
