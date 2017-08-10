@@ -215,3 +215,13 @@ For each line (so active and retired projects), a new python command will be gen
 `.. |version-${project_name}| replace:: ${project_version}\n"`
 
 For example, for the *4.4.0* release of the *52nSOS* project, the string will be `.. |version-52nSOS| replace:: 4.4.0`.
+
+### Selecting project who needs on overview and a quickstart building
+This code add the project name to lists for quickstart and overviews, if a Y is the columns/ groups 4 and 5. Some projects might have an overview but no quickstart, it is mostly libraries.
+
+    if ("${want_quickstart}" MATCHES "Y")
+        list(APPEND OSGeoLiveDoc_QUICKSTART "${project_name}")
+    endif()
+    if ("${want_overview}" MATCHES "Y")
+        list(APPEND OSGeoLiveDoc_OVERVIEW "${project_name}")
+    endif()
