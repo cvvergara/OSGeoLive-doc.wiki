@@ -158,11 +158,16 @@ Please indicate there is a quickstart or not, an overview or not, an openHub acc
 
 Overviews will be generated with the data from `projects_info.csv`, and links to quickstarts will be added automaticly.
 
+## reading the file 
 `file(STRINGS projects_info.csv OSGeoLiveDoc_PROJECTS_VERSIONS_FILE)` opens the csv file 
 
 `set (OSGeoLiveDoc_PROJECTS_VERSIONS "")` is prepared to stock data from the file
 
-Data are extracted with a regular expression, which detecte the column, but has to know the cumber of columns. Currently the file has 9 columns.
+Data are extracted with a regular expression, which detect the column, but has to know the number of columns. Currently the file has 9 columns.
+
+The file is processed line by line.
+
+## Slicing the lines with a regex
 
 `set (OSGeoLiveDoc_CONFIGURATION_REGEXP "^(.*)\\|(.*)\\|(.*)\\|(.*)\\|(.*)\\|(.*)\\|(.*)\\|(.*)\\|(.*)")`
 
@@ -197,3 +202,5 @@ This treatment can be seen with the `-DOSGeoLiveDoc_VERBOSE_DEBUG=ON` flag. It w
      -- cartaro is not for documentation
 
 Active projects will get want_quickstart and want_overview set to Y; the retired projects will be set to N and won't be used for documentation.
+
+This process is always done, but won't be print unless the `-DOSGeoLiveDoc_VERBOSE_DEBUG=ON` flag is used.
