@@ -5,6 +5,7 @@ Take info from:
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-07-28.log
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-07-31.log
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-09.log
+- http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-10.log
 
 
 ## Required softwares
@@ -244,6 +245,11 @@ There is several files that is need for the build, they are copied with the comm
 For example, `configure_file("settings.py" "settings.py")` will copy *settings.py* and **substitute** the variables defined in the cmake. Which is very handy.
 
 The csv files are copied but are not modified. They'll be loaded later in the html file with an another process.
+
+# Setting building variables
+
+The line `add_subdirectory(doc)` will add the **doc** folder to the build and all the files in it will be set with the variables from cmake, by copying the CMakeLists.txt file in each folder and subfolder.
+Each copy 
 
 # Comments in CMake
 There is no comments in CMake, but there is a way to have code that won't be executed.
