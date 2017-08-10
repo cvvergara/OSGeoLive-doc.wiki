@@ -168,7 +168,8 @@ Data are extracted with a regular expression, which detecte the column, but has 
 
 So `(.*)\\|` has to be repeated 9 times. If a column is added in projects_info.csv, it is mandatory to add one more `(.*)\\|` in the regex to find the new column.
 
-Each column will extracted by group, for example, column 3 will be extracted as group "\\3"
+Each column will extracted by group, for example, column 3 will be extracted as group "\\3";
+because it's a csv, it's kind of a 1 to 1 relationship between the group and the column.
 
 Quick explanation of the regex:
 
@@ -177,3 +178,9 @@ Quick explanation of the regex:
     \\|  <--- code for vertical line "|"
 
 The for each line in the file, the ones starting with **#** are treated as comments. Comments will be ignored and the  whole line replaced by a `#`.
+
+This part only use the 5 first column. 
+
+For example, group "\\3", will get the project version, and will be cleaned with `STRIP`:
+
+`string(STRIP ${project_version} project_version)` will strip the blanks spaces at the beginning and the end of the string. So " 4.2.1 " will return "4.2.1" and "4.2.2 beta " -> "4.2.2 beta".
