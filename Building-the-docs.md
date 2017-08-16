@@ -279,3 +279,47 @@ There is no comments in CMake, but there is a way to have code that won't be exe
     if(FALSE)
      <none executed code>
     endif()
+
+# Included files and folder
+CMake will use the files and folders in the main folder (aka `OSGeoLive-doc`) but only the ones present in the variables `OSGeoLiveDoc_FILES` and `OSGeoLiveDoc_FOLDERS`.
+
+In CMakeLists.txt they are set like that:
+
+```{bash}
+#---------------------
+# Files
+#---------------------
+set(OSGeoLiveDoc_FILES
+    #"disclaimer.rst"
+    "translators.rst"
+    "osgeo_contact.rst"
+    "contributors.rst"
+    "index.rst"
+    "contact.rst"
+    #"metrics.rst"
+    "sponsors.rst"
+    "welcome_message.txt"
+    "copyright.rst"
+    "download.rst"
+    "mac_installers.rst"
+    "presentation.rst"
+    "sponsors_osgeo.rst"
+    "prior_applications.rst"
+    "win_installers.rst"
+    )
+
+
+#---------------------
+# Directories
+#---------------------
+set(OSGeoLiveDoc_SUBDIRS
+    "WindowsInstallers"
+    "MacInstallers"
+    "presentation"
+    "quickstart"
+    "overview"
+    "standards"
+)
+```
+
+So commented out or deleted lines won"t be taken in account, and won't be translated.
