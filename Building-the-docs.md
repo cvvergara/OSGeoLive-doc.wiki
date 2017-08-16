@@ -6,6 +6,7 @@ Take info from:
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-07-31.log
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-09.log
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-10.log
+- http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-16.log
 
 
 ## Required softwares
@@ -20,6 +21,27 @@ Take info from:
 ### branching
 
 ## Build commands
+
+### Simpliest build
+This build will make the only the English version, it will be faster so you can visualize you changes.
+
+```{bash}
+## making the build folder (where builds will be put)
+mkdir build
+
+## Getting into the build directory
+cd build
+
+# Preparing the build
+cmake -DHTML=ON ..
+
+# Build html files
+make html
+
+```
+
+And you're done ! You can go to build/doc/_build/
+
 ### Choosing language
 
 By default, english is made, that way it will be always made. You can add languages easily with the flag `-D<Language code>=ON`
