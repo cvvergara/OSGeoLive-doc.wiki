@@ -341,3 +341,10 @@ endforeach()
 
 For example, the proccessed files for the Overview folder are extract from `${OSGeoLiveDoc_OVERVIEW})` built in the previous process (from `projects_info.csv`). Files not listed in `${OSGeoLiveDoc_OVERVIEW})` won't be processed.
 
+## Local list 
+
+Some *CMakeLists.txt* have a local list, for example in quickstart, there is local list for non project quickstart. It is quickstarts non included in the *projects_info.csv*.
+
+If a new project add its *.rst* file in the quickstart folder but forget to update *projects_info.csv*; the quickstart won't show.
+
+For a non project quickstart like *virtualization_quickstart*, which explain how to use OSGeo-Live in a virtual machine, it has to be set in the **LOCAL** variable of the quickstarts *CMakeLists.txt*.
