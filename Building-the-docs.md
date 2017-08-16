@@ -322,4 +322,4 @@ set(OSGeoLiveDoc_SUBDIRS
 )
 ```
 
-So commented out or deleted lines won"t be taken in account, and won't be translated.
+So commented out or deleted lines won"t be taken in account, and won't be translated. If you comment "overview", the overviews won't be built.
