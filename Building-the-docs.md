@@ -322,4 +322,10 @@ set(OSGeoLiveDoc_SUBDIRS
 )
 ```
 
-So commented out or deleted lines won"t be taken in account, and won't be translated. If you comment "overview", the overviews won't be built.
+So commented out or deleted lines won't be taken in account, and won't be translated. If you comment "overview", the overviews won't be built.
+
+# Directory processing
+In each directory files are processed with the parameters set in the local CMakeLists.txt. Except standards that are processed in the main CMakeLists.txt. The local CMakeLists.txt are initialized with variable from the main one.
+
+For example, the proccessed files for the Overview folder are extract from `${OSGeoLiveDoc_OVERVIEW})` built in the previous process (from `projects_info.csv`). Files not listed in `${OSGeoLiveDoc_OVERVIEW})` won't be processed.
+
