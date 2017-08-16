@@ -325,7 +325,19 @@ set(OSGeoLiveDoc_SUBDIRS
 So commented out or deleted lines won't be taken in account, and won't be translated. If you comment "overview", the overviews won't be built.
 
 # Directory processing
-In each directory files are processed with the parameters set in the local CMakeLists.txt. Except standards that are processed in the main CMakeLists.txt. The local CMakeLists.txt are initialized with variable from the main one.
+
+This process is managed by the command `add_subdirectory()` which tell **CMake** to look for a *CMakeLists.txt* in the subdirectory and execute it.
+
+For example, the last line of the main *CMakeLists.txt* is `add_subdirectory(doc)` so **CMake** will look into doc/ and execute the *CMakeLists.txt* in it. Several variables will be initialized like `${OSGeoLiveDoc_SUBDIRS}` which contains the folders to look into.
+
+Then the following loop will be looking in each named subfolder to execute its *CMakeLists.txt*
+
+```{bash}
+foreach (dir ${OSGeoLiveDoc_SUBDIRS})
+    message(STATUS "   Adding directory ${dir}")
+    add_subdirectory(${dir})
+endforeach()
+```
 
 For example, the proccessed files for the Overview folder are extract from `${OSGeoLiveDoc_OVERVIEW})` built in the previous process (from `projects_info.csv`). Files not listed in `${OSGeoLiveDoc_OVERVIEW})` won't be processed.
 
