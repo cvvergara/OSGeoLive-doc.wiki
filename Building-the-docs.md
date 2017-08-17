@@ -356,4 +356,6 @@ The CMakeLists.txt here to copy all projects  listed in `projetc_info.csv` and t
 
 Local CMakeLists.txt will be initialized with those variables.
 
-Note: in Overview, there is no local files. The Overview webpage (listing all projects) is generated with perl from data extract of `projects_info.csv`.
+### Overview folder
+
+ in Overview, there is no local files. The Overview webpage (listing all projects) is generated with perl from data extracted of `projects_info.csv`.
