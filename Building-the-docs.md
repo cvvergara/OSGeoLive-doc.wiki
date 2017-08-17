@@ -368,3 +368,11 @@ Standards were not part of the documentation any more, they have been removed. T
 
 
 Main files, present at the root of the project and website, are processed if listed in the variable `OSGeoLiveDoc_FILES` at the beginning of the *CMakeLists.txt*. They can be added and commented out easily.
+
+# Images
+
+The images folder is entirely copied to `build/doc/images`. All images are copied, even the one that are not used by the documentation any more. That need to be cleaned.
+
+# Scripts
+
+Some files are build with perl scripts like `overview.html` or `metrics`. Those scripts will be detailed below.
