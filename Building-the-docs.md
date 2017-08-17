@@ -349,3 +349,11 @@ Some *CMakeLists.txt* have a local list, for example in quickstart, there is loc
 If a new project add its *.rst* file in the quickstart folder but forget to update *projects_info.csv*; the quickstart won't show.
 
 For a non project quickstart like *virtualization_quickstart*, which explain how to use OSGeo-Live in a virtual machine, it has to be set in the **LOCAL** variable of the quickstarts *CMakeLists.txt*.
+
+## Quickstart and Overview folder
+
+The CMakeLists.txt here to copy all projects  listed in `projetc_info.csv` and transmitted with the variables `${OSGeoLiveDoc_QUICKSTART}` and `${OSGeoLiveDoc_OVERVIEW}`.
+
+Local CMakeLists.txt will be initialized with those variables.
+
+Note: in Overview, there is no local files. The Overview webpage (listing all projects) is generated with perl from data extract of `projects_info.csv`.
