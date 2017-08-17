@@ -363,3 +363,8 @@ Local CMakeLists.txt will be initialized with those variables.
 ## Standards
 
 Standards were not part of the documentation any more, they have been removed. The process is still there, in case they come back into the documentation. 
+
+## Main files
+
+
+Main files, present at the root of the project and website, are processed if listed in the variable `OSGeoLiveDoc_FILES` at the beginning of the *CMakeLists.txt*. They can be added and commented out easily.
