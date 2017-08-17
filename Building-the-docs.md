@@ -12,10 +12,10 @@ Take info from:
 
 ## Required softwares
 
-* sphinx
 * CMake
 * git
 * perl
+* sphinx
 
 ## Preparing the repository
 ### cloning the repository
@@ -359,3 +359,7 @@ Local CMakeLists.txt will be initialized with those variables.
 ### Overview folder
 
  in Overview, there is no local files. The Overview webpage (listing all projects) is generated with perl from data extracted of `projects_info.csv`.
+
+## Standards
+
+Standards were not part of the documentation any more, they have been removed. The process is still there, in case they come back into the documentation. 
