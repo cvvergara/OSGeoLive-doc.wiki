@@ -1,6 +1,7 @@
 
 Here put examples on how to build the docs
-Take info from:
+
+Logs of documentation writing:
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-07-27.log
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-07-28.log
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-07-31.log
