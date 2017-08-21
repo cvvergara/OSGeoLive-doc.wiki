@@ -15,7 +15,8 @@ Logs of documentation writing:
 
 * CMake
 * git
-* perl
+* perl:
+    - 1 hour tutorial: https://www.youtube.com/watch?v=WEghIXs8F6c
 * sphinx
 
 ## Preparing the repository
