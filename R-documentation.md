@@ -7,7 +7,7 @@ http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-23.log
 ### Contributing
 
 #### Contribution statement
-Before sending your contributions, please subscribe to the mailing list
+Before sending your contributions, please subscribe to the [mailing list](https://lists.osgeo.org/mailman/listinfo/live-demo)
 
 Then send a short presentation and add those lines:
 
