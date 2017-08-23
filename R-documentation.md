@@ -9,6 +9,8 @@ https://github.com/pgRouting/pgrouting/blob/master/CONTRIBUTING.md
 
 ### Contributing
 
+#### Ressources / Help
+
 #### Contribution statement
 
 Before sending your contributions, please subscribe to the [mailing list](https://lists.osgeo.org/mailman/listinfo/live-demo)
@@ -20,6 +22,11 @@ Then send a short presentation to the mailing list with those lines:
 > OSGeo-Live license guidelines at the time of contribution"
 
 #### Learning about git
+
+Using git can be difficult if you are not used to it. To get some taste of the git / github wokflow, please read the [Happy Git and GitHub for the useR](http://happygitwithr.com) book.
+
+It is a 2 hours read and explain really well how to install, configure and use git and how to work with github. 
+
 
 #### Clone
 #### Get a local copy
