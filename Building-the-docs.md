@@ -383,4 +383,31 @@ Some files are build with perl scripts like `overview.html` or `metrics`. Those 
 
 ## overview.html
 
-This file is the overview of all projects, and is generated from data in `projects_info.csv`.
+[overview.html](https://live.osgeo.org/en/overview/overview.html) is the overview of all projects, and is generated from data in `projects_info.csv`. So retired project wouldn't appear in it.
+
+The script is there:
+https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_header/doc/scripts/build_overview.pl
+
+First three lines are testing the shell and args.
+
+There is includes  (`pragmas`) from perl library used by the script in line 6 to 8.
+
+Then three specials variables are declared:
+- *name (filename)
+- *dir (get the directory of the perl script)
+- *prune (get the path to the perl script)
+
+They are shortcuts for functions (`*File::Find::name` is a function returning the filename).
+
+Those varaibles are loaded with informations from the CMake:
+* `$DEBUG = "@OSGeoLiveDoc_DEBUG@";`
+* `$version = "@OSGeoLiveDoc_VERSION@";`
+* `$projects_info_file = '@CMAKE_SOURCE_DIR@/projects_info.csv';`
+* `$output_file = '@CMAKE_BINARY_DIR@/doc/overview/overview.rst';`
+
+#### See if the `projects_info.csv` file exist, if don't the script stop and throws an error:
+
+`die "ERROR: Failed to find: '$projects_info_file'\n" unless -f $projects_info_file;`
+
+
+
