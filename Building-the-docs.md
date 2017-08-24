@@ -409,10 +409,11 @@ Those varaibles are loaded with informations from the CMake:
 
 `die "ERROR: Failed to find: '$projects_info_file'\n" unless -f $projects_info_file;`
 
-#### Get the configuration from projects_info.csv
+### Get the configuration from projects_info.csv
 This line parse the projects_info file and stores it in `$configuration`. If the flag `-DOSGeoLiveDoc_DEBUG=ON` is used, then a comment line will be print.
 
 ```perl
 my $configuration = read_and_parse_configuration($projects_info_file);
 ```
-
+#### read_and_parse_configuration subroutine
+This subroutine takes a file in parameter. It is stored in $file with the keyword `shift`.
