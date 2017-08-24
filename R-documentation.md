@@ -23,9 +23,9 @@ Then send a short presentation to the mailing list with those lines:
 
 #### Learning about git
 
-Using git can be difficult if you are not used to it. To get some taste of the git / github wokflow, please read the [Happy Git and GitHub for the useR](http://happygitwithr.com) book.
+Git can be difficult if you are not used to it. To get some taste of the git / github workflow, please read the [Happy Git and GitHub for the useR](http://happygitwithr.com) book.
 
-It is a 2 hours read and explain really well how to install, configure and use git and how to work with github workflow. The subject is R (a little) but it is the same workflow OpenSource projects use. 
+It is a 2 hours read and explain really well how to install, configure and use git and how to work with the github workflow. The subject is R (a little) but it is the same workflow OpenSource projects use. 
 
 
 #### Clone
