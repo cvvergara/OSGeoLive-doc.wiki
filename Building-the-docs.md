@@ -10,7 +10,7 @@ Logs of documentation writing:
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-16.log
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-17.log
 - generating overview:
-    * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-17.log
+    * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-24.log
 
 
 ## Required softwares
@@ -409,5 +409,10 @@ Those varaibles are loaded with informations from the CMake:
 
 `die "ERROR: Failed to find: '$projects_info_file'\n" unless -f $projects_info_file;`
 
+#### Get the configuration from projects_info.csv
+This line parse the projects_info file and stores it in `$configuration`. If the flag `-DOSGeoLiveDoc_DEBUG=ON` is used, then a comment line will be print.
 
+```perl
+my $configuration = read_and_parse_configuration($projects_info_file);
+```
 
