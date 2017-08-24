@@ -380,3 +380,7 @@ The images folder is entirely copied to `build/doc/images`. All images are copie
 # Scripts
 
 Some files are build with perl scripts like `overview.html` or `metrics`. Those scripts will be detailed below.
+
+## overview.html
+
+This file is the overview of all projects, and is generated from data in `projects_info.csv`.
