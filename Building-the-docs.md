@@ -436,3 +436,14 @@ For example, with the following line:
 The instructions will put the line in the bucket that has the name *Web Services*.
 
 At the end of the loop, the file is closed and the hash with the collected data is returned.
+
+In the script, hte hash will be store in `$configuration`.
+
+### Building sections
+
+Sections are stored in `$sections`.
+
+For each defined sections, there will be a call for the section in `$configuration`.
+It use the subroutine `get_section`.
+
+The result will be append to `$sections`
