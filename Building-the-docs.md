@@ -9,6 +9,8 @@ Logs of documentation writing:
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-10.log
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-16.log
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-17.log
+- generating overview:
+    * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-17.log
 
 
 ## Required softwares
