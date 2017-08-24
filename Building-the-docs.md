@@ -470,6 +470,17 @@ get_sections() workflow:
 When all projects have been read, the toctree is added to the contents, then the bullets.
 The contents is returned.
 
-#### Writing the file
+### Writing the file
+
+When all the sections are build and added to `$sections`, the subroutine `write_script()` is called.
+
+It takes one parameter, `$sections` with all the sections, in the right order.
+
+1. it tries to create the output file (or die if cannot)
+2. write out the header and the commands to clean up the old extension
+3. paste the content of `$sections` after the toc (`.. contents:\n :local:`) and before prior applications
+4. close the file
 
 
+## Script exit
+When the script is done, it exit returning `0`. It is a mandatory for perl.
