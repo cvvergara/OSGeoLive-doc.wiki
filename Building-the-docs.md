@@ -447,4 +447,11 @@ Sections are stored in `$sections`.
 For each defined sections, there will be a call for the section in `$configuration`.
 It use the subroutine `get_section`.
 
-The result will be append to `$sections`
+The result will be append to `$sections`.
+
+#### get_sections()
+
+This subroutine  take two parameters:
+* the name of the section
+* the variable where the configuration is stored
+
