@@ -438,7 +438,7 @@ The instructions will put the line in the bucket that has the name *Web Services
 
 At the end of the loop, the file is closed and the hash with the collected data is returned.
 
-In the script, hte hash will be store in `$configuration`.
+In the script, the hash will be store in `$configuration`.
 
 ### Building sections
 
@@ -454,4 +454,22 @@ The result will be append to `$sections`.
 This subroutine  take two parameters:
 * the name of the section
 * the variable where the configuration is stored
+
+> Note:
+> There is a lot of concatenation in this subroutine.
+> It is short written with `.=`
+
+get_sections() workflow:
+- prepare the section headers and toc tree
+- split values around the `|`and store it in an array (@values)
+- cleans the excess `|` and spaces in in each value
+- Test it *overview* is set to `Y` then handle the overview by adding it to the toctree and adding the bullet line
+- Test it *quickstart* is set to `Y` then handle the quickstart by adding it to the toctree and adding the bullet line between brackets
+- Write the comment / short description if provided.
+
+When all projects have been read, the toctree is added to the contents, then the bullets.
+The contents is returned.
+
+#### Writing the file
+
 
