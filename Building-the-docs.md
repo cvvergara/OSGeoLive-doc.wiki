@@ -417,3 +417,20 @@ my $configuration = read_and_parse_configuration($projects_info_file);
 ```
 #### read_and_parse_configuration subroutine
 This subroutine takes a file in parameter. It is stored in $file with the keyword `shift`.
+
+Then an empty Hash called %hash is initialized. It will store hashes extracted during the process.
+
+The script will try to open the file in parameter or die and throws an error.
+
+Then a while loop reads the file line by line and exit when the file is empty (operation becomes `TRUE`).
+During the while loop several actions are made:
+- ignores the commented lines;
+- clean the line by removing spaces surplus;
+- ignores project who are not subject to documentation (no overview and / or no quickstart)
+- get lines in the right bucket (section) `$hash{$values[5]}`
+
+For example, with the following line:
+
+`Y | 52nSOS | 4.4.0 | Y | Y | Web Services | | Sensor Observation Service | SensorObservationService`
+
+The instructions will put the line in the bucket that has the name *Web Services*.
