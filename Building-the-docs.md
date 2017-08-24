@@ -434,3 +434,5 @@ For example, with the following line:
 `Y | 52nSOS | 4.4.0 | Y | Y | Web Services | | Sensor Observation Service | SensorObservationService`
 
 The instructions will put the line in the bucket that has the name *Web Services*.
+
+At the end of the loop, the file is closed and the hash with the collected data is returned.
