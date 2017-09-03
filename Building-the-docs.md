@@ -1,10 +1,10 @@
-
 Here put examples on how to build the docs
 
 Logs of documentation writing:
+
 - Building the docs: 
-   * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-07-27.log
-   * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-07-28.log
+    * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-07-27.log
+    * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-07-28.log
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-07-31.log
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-09.log
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-10.log
@@ -16,11 +16,11 @@ Logs of documentation writing:
 
 ## Required softwares
 
-* CMake
+* CMake (>= 2.8)
 * git
 * perl:
     - 1 hour tutorial: https://www.youtube.com/watch?v=WEghIXs8F6c
-* sphinx
+* sphinx (>=1.1)
 
 ## Preparing the repository
 ### cloning the repository
@@ -29,9 +29,10 @@ Logs of documentation writing:
 ## Build commands
 
 ### Simpliest build
-This build will make the only the English version, it will be faster so you can visualize you changes.
 
-```{bash}
+This build will only make the English version and will be faster so you can quickly visualize your changes.
+
+```bash
 ## making the build folder (where builds will be put)
 mkdir build
 
@@ -39,72 +40,32 @@ mkdir build
 cd build
 
 # Preparing the build
-cmake -DHTML=ON ..
+cmake -DHTML=ON ..       # don't forget the .. at the end !!
 
 # Build html files
 make html
 
 ```
 
-And you're done ! You can go to build/doc/_build/
+And you're done ! You can go to `build/doc/_build/` and open `index.html` in a web browser.
 
-### Choosing language
 
-By default, english is made, that way it will be always made. You can add languages easily with the flag `-D<Language code>=ON`
+### Main workflow
+* make the build directory `mkdir build`
 
-For example, to get spanish:
+* get into build/: `cd build/`
 
-`cmake -DHTML=ON -DES=ON`
+#### Prepare the build with CMake
+With `cmake -D<build option>=ON  ..` with the option in uppercase:
 
-### CMake
-CMake is use to build the repository instead of simply make.
-CMake configuration is in CMakeLists.txt. CMake says how the build is made.
+`cmake -DSINGLEHTML=ON  ..`
 
-This file allows to set a few things:
+#### Available options
+Available options can be see with the command:
 
-### Checking CMake version
-`cmake_minimum_required(VERSION 2.8 FATAL_ERROR)`
+`cmake -L ..`
 
-### Checking build folder
-```{bash}
-if ( ${CMAKE_SOURCE_DIR} STREQUAL ${CMAKE_BINARY_DIR} )
-    message(FATAL_ERROR "In-source builds not allowed.
-    Please make a new directory (called a build directory) and run CMake from there.
-    You may need to remove CMakeCache.txt." )
-endif()
-```
-### Changing the version number
-
-`set(OSGeoLiveDoc_VERSION_MAJOR "12")`
-
-`set(OSGeoLiveDoc_VERSION_MINOR "0")`
-
-`set(OSGeoLiveDoc_VERSION_PATCH "0")`
-
-`set(OSGeoLiveDoc_VERSION_DEV "-dev")`
-
-### Checking the sphinx version
-To build, you sphinx 1.1 and above:
-
-`set(SPHINX_MINIMUM_VERSION "1.1")`
-
-If not a warning will be displayed.
-
-### Checking Perl
-Perl is needed at some point
-
-### Debugging
-There is 2 versions: regular and verbose.
-
-The first one can be called with this flag: `-DOSGeoLiveDoc_DEBUG=ON`
-
-For example: `cmake -DHTML=ON -DES=ON -DOSGeoLiveDoc_DEBUG=ON ..`
-
-The verbose debug is called with this flag: `-DOSGeoLiveDoc_VERBOSE_DEBUG=ON`
-
-For example: `cmake -DHTML=ON -DES=ON -DOSGeoLiveDoc_VERBOSE_DEBUG=ON ..`
-
-### Building options
+##### Building options
 There is several option available to the build:
 
 * HTML (plain HTML)
@@ -115,8 +76,11 @@ There is several option available to the build:
 * HTMLHELP 
 * LATEX (LaTeX format, used to generate pdfs)
 
-### Languages option
+
+##### Languages options
+
 As for now the supported languages are:
+
 * "ca"  
 * "de"  
 * "es"  
@@ -128,52 +92,141 @@ As for now the supported languages are:
 * "ru"
 * "hu", "el", "id" and "zh" are not available yet (bug fixe in progress)
 
-By default, english ("en") will be always built.
 
-To use a specific language, use the cmake flag `-D<language code>=ON -D<another language code>=ON`
+By default, english will be always made. You can add languages easily with the flag `-D<Language code>=ON`
+
+For example, to get spanish:
+
+`cmake -DHTML=ON -DES=ON`
+
+
+To use a specific language, use the cmake flag `-D<language code in uppercase>=ON -D<another language code in uppercase>=ON`
 
 You can pass no language flag (building only english) or as many flag as there is supported languages (and built all of them).
 
 To build all languages you can use the flag `-DALL_LANG=ON`
 
 The option (`-DES=ON ...` or `-DALL_LANG=ON`) are kept in the `OSGeoLiveDoc_BUILD_LANGUAGES` variable,
-which is automatically filled.
+which is automatically filled by CMake.
 
 
-### Available options
-Available options can be see with the command:
 
-`cmake -L ..`
-
-## Main workflow
-* make the build directory `mkdir build`
-
-* get into build/: `cd build/`
-
-### Prepare the build with CMake
-With `cmake -D<build option>=ON  ..` with the option in uppercase:
-
-`cmake -DSINGLEHTML=ON  ..`
-
-### make the build
+#### make the build
 `make <option>` with option in lowercase:
 
 `make singlehtml`
 
-# about Sphinx
+#### about Sphinx
 Sphinx generates the po files used by transifex.
 
+
+
 Sphinx needs locales, english is set by default. Other locales are generated from the languages
-in `OSGeoLiveDoc_SUPPORTED_LANGUAGES`
+in `OSGeoLiveDoc_SUPPORTED_LANGUAGES` variable in `CMakeLists.txt`. For more details, see above.
 
-# adding a new language:
-Add the 2 letters code in `set(OSGeoLiveDoc_SUPPORTED_LANGUAGES "ca"  "de"  "es"  "fr"  "it"  "ja"  "ko"  "pl"  "ru")`
 
-Then add a new `INSERT_INTO_MAP` command to add the language to the lang bar. For example:
+## Projects management
+
+Projects are loaded from the `projects_info.csv` file. It is the main entry point.
+
+> Note: Actually, it is manually build from this file:
+>https://docs.google.com/spreadsheets/d/1Dem6RYkokaX61N8VcomebtqZvcUP-OOt14jt6GPL2TY/edit#gid=2122109332
+
+To add a project or update project version, modify the projects_csv file:
+https://github.com/<PATH TO FILE>/projects_info.csv
+
+Please indicate if there is a quickstart or not, an overview or not, an openHub account or not, the version, if it is an OSGeo project, or community or none of those.
+
+Overviews will be generated with the data from `projects_info.csv`, and links to quickstarts will be added automaticly.
+
+More information how CMake use this file are available above.
+
+## Debugging
+There is 2 versions: regular and verbose.
+
+The first one can be called with this flag: `-DOSGeoLiveDoc_DEBUG=ON`
+
+For example: `cmake -DHTML=ON -DES=ON -DOSGeoLiveDoc_DEBUG=ON ..`
+
+The verbose debug is called with this flag: `-DOSGeoLiveDoc_VERBOSE_DEBUG=ON`
+
+For example: `cmake -DHTML=ON -DES=ON -DOSGeoLiveDoc_VERBOSE_DEBUG=ON ..`
+
+## Configuring CMake / Setting the build
+
+CMake is use to build the repository instead of simply make because it can be finely tuned.
+CMake configuration is done by the `CMakeLists.txt`. CMake says how the build is made from that file.
+
+This file allows to set a few things:
+
+#### Checking CMake version
+`cmake_minimum_required(VERSION 2.8 FATAL_ERROR)`
+
+#### Checking build folder
+
+The first thing that CMake does is to check if you are in the folder called `build`. If it is not the case, CMake will return an error.
+
+```{bash}
+if ( ${CMAKE_SOURCE_DIR} STREQUAL ${CMAKE_BINARY_DIR} )
+message(FATAL_ERROR "In-source builds not allowed.
+Please make a new directory (called a build directory) and run CMake from there.
+You may need to remove CMakeCache.txt." )
+endif()
+```
+
+#### Changing the version number
+In `CMakeLists.txt`, you can change the OSGeo-Live version number with the following variables:
+
+```{bash}
+## Major version
+set(OSGeoLiveDoc_VERSION_MAJOR "12")
+
+## minor version
+set(OSGeoLiveDoc_VERSION_MINOR "0")
+
+## Patch number
+set(OSGeoLiveDoc_VERSION_PATCH "0")
+
+## if it is a development version, a Release Candidate or a final release
+set(OSGeoLiveDoc_VERSION_DEV "-dev")
+```
+
+#### Checking the sphinx version
+To build, you sphinx 1.1 and above:
+
+`set(SPHINX_MINIMUM_VERSION "1.1")`
+
+If not a warning will be displayed. If you need a more recent version to build the doc, you can test it from here.
+
+#### Checking Perl
+Perl is needed at some point, so 
+
+
+
+
+
+
+#### Adding / removing a language
+
+Add the 2 letters code of the new language:
+
+```bash
+set(OSGeoLiveDoc_SUPPORTED_LANGUAGES "ca"  "de"  "es"  "fr"  "it"  "ja"  "ko"  "pl"  "ru")
+```
+
+Then add a new `INSERT_INTO_MAP` command to add the language to the lang navigation bar (in `index.html`). For example:
 
 `INSERT_INTO_MAP("fr" "Français")`
+in the `CMakeLists.txt`.
 
-# Projects management
+
+
+The line `set(OSGeoLiveDoc_ENGLISH "en")` is not supposed to change, it sets the default build in english.
+
+
+
+
+### Projects management
 
 Projects are loaded from the `projects_info.csv` file. It is the main entry point.
 
@@ -207,9 +260,9 @@ because it's a csv, it's kind of a 1 to 1 relationship between the group and the
 
 Quick explanation of the regex:
 
-    ^ <---  beginning of line
-    (.*)  <---- any character = "."   any number of times = "*"  grouped "("  ")"
-    \\|  <--- code for vertical line "|"
+^ <---  beginning of line
+(.*)  <---- any character = "."   any number of times = "*"  grouped "("  ")"
+\\|  <--- code for vertical line "|"
 
 The for each line in the file, the ones starting with **#** are treated as comments. Comments will be ignored and the  whole line replaced by a `#`.
 
@@ -224,14 +277,14 @@ For example, group "\\3", will get the project version, and will be cleaned with
 ### Debugging
 This treatment can be seen with the `-DOSGeoLiveDoc_VERBOSE_DEBUG=ON` flag. It will show something like that:
 
-     -- Y    52nSOS  4.4.0   want_quickstart:Y   want_overview:Y
-     -- Y    52nWPS  3.6.1   want_quickstart:Y   want_overview:Y
-     -- N    52nWSS  retired     want_quickstart:N   want_overview:N
-     -- 52nWSS is not for documentation
-     -- N    atlasstyler     retired     want_quickstart:N   want_overview:N
-     -- atlasstyler is not for documentation
-     -- N    cartaro     retired     want_quickstart:N   want_overview:N
-     -- cartaro is not for documentation
+-- Y    52nSOS  4.4.0   want_quickstart:Y   want_overview:Y
+-- Y    52nWPS  3.6.1   want_quickstart:Y   want_overview:Y
+-- N    52nWSS  retired     want_quickstart:N   want_overview:N
+-- 52nWSS is not for documentation
+-- N    atlasstyler     retired     want_quickstart:N   want_overview:N
+-- atlasstyler is not for documentation
+-- N    cartaro     retired     want_quickstart:N   want_overview:N
+-- cartaro is not for documentation
 
 Active projects will get want_quickstart and want_overview set to Y; the retired projects will be set to N and won't be used for documentation.
 
@@ -248,20 +301,20 @@ For example, for the *4.4.0* release of the *52nSOS* project, the string will be
 ### Selecting project who needs on overview and a quickstart building
 This code add the project name to lists for quickstart and overviews, if a Y is the columns/ groups 4 and 5. Some projects might have an overview but no quickstart, it is mostly libraries.
 
-    if ("${want_quickstart}" MATCHES "Y")
-        list(APPEND OSGeoLiveDoc_QUICKSTART "${project_name}")
-    endif()
-    if ("${want_overview}" MATCHES "Y")
-        list(APPEND OSGeoLiveDoc_OVERVIEW "${project_name}")
-    endif()
+if ("${want_quickstart}" MATCHES "Y")
+list(APPEND OSGeoLiveDoc_QUICKSTART "${project_name}")
+endif()
+if ("${want_overview}" MATCHES "Y")
+list(APPEND OSGeoLiveDoc_OVERVIEW "${project_name}")
+endif()
 
 # Standards
 Standards are builded with this set of commandes:
 
-    set(OSGeoLiveDoc_STANDARDS
-        "csw"  "gml"  "sld"  "wcs"  "wms"
-        "fe"   "kml"  "sensorml"  "sos"  "wfs"  "wps"
-        )
+set(OSGeoLiveDoc_STANDARDS
+"csw"  "gml"  "sld"  "wcs"  "wms"
+"fe"   "kml"  "sensorml"  "sos"  "wfs"  "wps"
+)
 # Other settings
 There is several files that is need for the build, they are copied with the command `configure_file()`
 
@@ -282,9 +335,9 @@ Each copy
 # Comments in CMake
 There is no comments in CMake, but there is a way to have code that won't be executed.
 
-    if(FALSE)
-     <none executed code>
-    endif()
+if(FALSE)
+<none executed code>
+endif()
 
 # Included files and folder
 CMake will use the files and folders in the main folder (aka `OSGeoLive-doc`) but only the ones present in the variables `OSGeoLiveDoc_FILES` and `OSGeoLiveDoc_FOLDERS`.
@@ -296,35 +349,35 @@ In CMakeLists.txt they are set like that:
 # Files
 #---------------------
 set(OSGeoLiveDoc_FILES
-    #"disclaimer.rst"
-    "translators.rst"
-    "osgeo_contact.rst"
-    "contributors.rst"
-    "index.rst"
-    "contact.rst"
-    #"metrics.rst"
-    "sponsors.rst"
-    "welcome_message.txt"
-    "copyright.rst"
-    "download.rst"
-    "mac_installers.rst"
-    "presentation.rst"
-    "sponsors_osgeo.rst"
-    "prior_applications.rst"
-    "win_installers.rst"
-    )
+#"disclaimer.rst"
+"translators.rst"
+"osgeo_contact.rst"
+"contributors.rst"
+"index.rst"
+"contact.rst"
+#"metrics.rst"
+"sponsors.rst"
+"welcome_message.txt"
+"copyright.rst"
+"download.rst"
+"mac_installers.rst"
+"presentation.rst"
+"sponsors_osgeo.rst"
+"prior_applications.rst"
+"win_installers.rst"
+)
 
 
 #---------------------
 # Directories
 #---------------------
 set(OSGeoLiveDoc_SUBDIRS
-    "WindowsInstallers"
-    "MacInstallers"
-    "presentation"
-    "quickstart"
-    "overview"
-    "standards"
+"WindowsInstallers"
+"MacInstallers"
+"presentation"
+"quickstart"
+"overview"
+"standards"
 )
 ```
 
@@ -337,11 +390,11 @@ This process is managed by the command `add_subdirectory()` which tell **CMake**
 For example, the last line of the main *CMakeLists.txt* is `add_subdirectory(doc)` so **CMake** will look into doc/ and execute the *CMakeLists.txt* in it. Several variables will be initialized like `${OSGeoLiveDoc_SUBDIRS}` which contains the folders to look into.
 
 Then the following loop will be looking in each named subfolder to execute its *CMakeLists.txt*
-
-```{bash}
+  
+  ```{bash}
 foreach (dir ${OSGeoLiveDoc_SUBDIRS})
-    message(STATUS "   Adding directory ${dir}")
-    add_subdirectory(${dir})
+message(STATUS "   Adding directory ${dir}")
+add_subdirectory(${dir})
 endforeach()
 ```
 
@@ -363,7 +416,7 @@ Local CMakeLists.txt will be initialized with those variables.
 
 ### Overview folder
 
- in Overview, there is no local files. The Overview webpage (listing all projects) is generated with perl from data extracted of `projects_info.csv`.
+in Overview, there is no local files. The Overview webpage (listing all projects) is generated with perl from data extracted of `projects_info.csv`.
 
 ## Standards
 
@@ -407,8 +460,8 @@ Those varaibles are loaded with informations from the CMake:
 * `$output_file = '@CMAKE_BINARY_DIR@/doc/overview/overview.rst';`
 
 #### See if the `projects_info.csv` file exist, if don't the script stop and throws an error:
-
-`die "ERROR: Failed to find: '$projects_info_file'\n" unless -f $projects_info_file;`
+  
+  `die "ERROR: Failed to find: '$projects_info_file'\n" unless -f $projects_info_file;`
 
 ### Get the configuration from projects_info.csv
 This line parse the projects_info file and stores it in `$configuration`. If the flag `-DOSGeoLiveDoc_DEBUG=ON` is used, then a comment line will be print.
@@ -425,14 +478,14 @@ The script will try to open the file in parameter or die and throws an error.
 
 Then a while loop reads the file line by line and exit when the file is empty (operation becomes `TRUE`).
 During the while loop several actions are made:
-- ignores the commented lines;
+  - ignores the commented lines;
 - clean the line by removing spaces surplus;
 - ignores project who are not subject to documentation (no overview and / or no quickstart)
 - get lines in the right bucket (section) `$hash{$values[5]}`
 
 For example, with the following line:
-
-`Y | 52nSOS | 4.4.0 | Y | Y | Web Services | | Sensor Observation Service | SensorObservationService`
+  
+  `Y | 52nSOS | 4.4.0 | Y | Y | Web Services | | Sensor Observation Service | SensorObservationService`
 
 The instructions will put the line in the bucket that has the name *Web Services*.
 
@@ -452,15 +505,15 @@ The result will be append to `$sections`.
 #### get_sections()
 
 This subroutine  take two parameters:
-* the name of the section
+  * the name of the section
 * the variable where the configuration is stored
 
 > Note:
-> There is a lot of concatenation in this subroutine.
+  > There is a lot of concatenation in this subroutine.
 > It is short written with `.=`
 
 get_sections() workflow:
-- prepare the section headers and toc tree
+  - prepare the section headers and toc tree
 - split values around the `|`and store it in an array (@values)
 - cleans the excess `|` and spaces in in each value
 - Test it *overview* is set to `Y` then handle the overview by adding it to the toctree and adding the bullet line
