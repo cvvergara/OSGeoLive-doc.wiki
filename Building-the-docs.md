@@ -542,7 +542,11 @@ When the script is done, it exit returning `0`. It is a mandatory for perl.
 
 ### Variables
 
-my $DEBUG = "OFF";
-my $version = "12.0.0.-dev";
-my $projects_info_file = '/<PATH TO>/projects_info.csv';
-my $output_file = '/home/<PATH TO>/build/doc/scripts/../metrics.rst';
+The variables are loaded by CMake during the build from data in `CMakeLists.txt`.
+
+```perl
+my $DEBUG = "@OSGeoLiveDoc_DEBUG@";
+my $version = "@OSGeoLiveDoc_VERSION@";
+my $projects_info_file = '@CMAKE_SOURCE_DIR@/projects_info.csv';
+my $output_file = '@CMAKE_CURRENT_BINARY_DIR@/../metrics.rst';
+```
