@@ -537,3 +537,12 @@ It takes one parameter, `$sections` with all the sections, in the right order.
 
 ## Script exit
 When the script is done, it exit returning `0`. It is a mandatory for perl.
+
+# Metrics.pl
+
+### Variables
+
+my $DEBUG = "OFF";
+my $version = "12.0.0.-dev";
+my $projects_info_file = '/<PATH TO>/projects_info.csv';
+my $output_file = '/home/<PATH TO>/build/doc/scripts/../metrics.rst';
