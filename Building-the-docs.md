@@ -12,6 +12,8 @@ Logs of documentation writing:
 - http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-17.log
 - generating overview:
     * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-24.log
+- Fixing issues:
+    * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-09-05.log
 
 
 ## Required softwares
@@ -22,6 +24,13 @@ Logs of documentation writing:
     - 1 hour tutorial: https://www.youtube.com/watch?v=WEghIXs8F6c
 * sphinx (>=1.1)
 
+### Installing dependencies
+On `ubuntu 16.04`
+```bash
+sudo apt install cmake git
+
+sudo pip install sphinx
+```
 ## Preparing the repository
 ### cloning the repository
 ### branching
@@ -550,3 +559,37 @@ my $version = "@OSGeoLiveDoc_VERSION@";
 my $projects_info_file = '@CMAKE_SOURCE_DIR@/projects_info.csv';
 my $output_file = '@CMAKE_CURRENT_BINARY_DIR@/../metrics.rst';
 ```
+
+# Useful commands
+### Rename or move files and rename all occurences
+#### Moving the files to the right folder
+```bash
+git mv doc/images/projects/gvsigFOOOOOOOOOOOO doc/images/projects/gvsig
+
+# see the change
+git status
+```
+
+#### Changing all occurrences 
+To do that, we will use a one liner perl command to change from projects/gvsigFOOOOOOOOOOOO to projects/gvsig
+
+the `/` is special in perl so, `\` is prepended in the command from projects\/gvsigFOOOOOOOOOOOO to projects\/gvsig
+
+#### THE command:
+```bash
+perl -pi -e "s/projects\/gvsigFOOOOOOOOOOOO/projects\/gvsig/" $(git ls-files)
+```
+
+* `git ls-files` : lists the files that git knows about
+
+* `perl` <--- use that
+
+* `-pi` <--- one liner
+
+* `-e` <-- do changes on the file and save them on the file
+
+* "s/projects\/gvsigFOOOOOOOOOOOO/projects\/gvsig/"  <<< s/<from>/<to>/ substitute from to
+
+* `$(git ls-files)`   <---- $(<command>)
+
+* `git ls-files` <--- generates filenames know to git
