@@ -618,3 +618,6 @@ Locales are stocked in the (locales folder](https://github.com/cvvergara/OSGeoLi
 - second time, when the translated strings are retrieved from [Transifex](https://www.transifex.com/osgeo/osgeolive) 
 
 Waiting for [issue #44](https://github.com/cvvergara/OSGeoLive-doc/issues/44) to be fixed.
+
+# Sphinx commands
+Last part of 
