@@ -604,3 +604,6 @@ When updating the docs, it can happen that some images are not removed. So the [
 Sphinx need a conf.py file with several data. With this project, it is built from [conf.py.in](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_header/doc/conf.py.in) where @var@ are modified with data from CMakeLists.txt.
 
 The original [conf.py](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_header/doc/conf.py) should be remove at the end of the project. This is done a the [L. 76 of CMakeLists.txt](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_header/doc/CMakeLists.txt#L76)
+
+# Theming
+Themes are stock in the `_theme` subdirectory, they are loaded by the line [L. 79 of CMakeLists.txt](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_header/doc/CMakeLists.txt#L79)
