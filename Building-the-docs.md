@@ -593,3 +593,7 @@ perl -pi -e "s/projects\/gvsigFOOOOOOOOOOOO/projects\/gvsig/" $(git ls-files)
 * `$(git ls-files)`   <---- $(<command>)
 
 * `git ls-files` <--- generates filenames know to git
+
+# Check and remove unused images
+
+When updating the docs, it can happen that some images are not removed. So the [remove_unsused_images.sh](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_header/bin/remove_unsused_images.sh) script check all the projects (current and retired).
