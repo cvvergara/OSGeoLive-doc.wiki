@@ -14,9 +14,10 @@ Logs of documentation writing:
     * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-24.log
 - Fixing issues:
     * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-09-05.log
-- Conf.py and locales:
+- Conf.py and locales (1/2):
     * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-09-06.log
-
+- locales (2/2) and sphinx command
+   * next time 
 ## Required softwares
 
 * CMake (>= 2.8)
@@ -620,4 +621,5 @@ Locales are stocked in the (locales folder](https://github.com/cvvergara/OSGeoLi
 Waiting for [issue #44](https://github.com/cvvergara/OSGeoLive-doc/issues/44) to be fixed.
 
 # Sphinx commands
-Last part of 
+
+The [lines l.115 to l.156](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_header/doc/CMakeLists.txt#L115) are sphinx commands.
