@@ -609,3 +609,10 @@ The original [conf.py](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_he
 Themes are stock in the `_theme` subdirectory, they are loaded by the line [L. 79 of CMakeLists.txt](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_header/doc/CMakeLists.txt#L79)
 
 There is a small [local CMakeLists.txt](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_header/doc/_themes/overview/CMakeLists.txt) for each theme. It is used to configure the language bar with the asked languages.
+
+# Locales
+
+Locales are stocked in the (loales folder](https://github.com/cvvergara/OSGeoLive-doc/tree/cm_fix_header/locale). This folder is updated by 2 distincts processes:
+
+- first time, by sphinx, when building the strings to be translated (before pushing it to **Trasifex**)
+- second time, when the translated strings are retrieved from [Transifex](https://www.transifex.com/osgeo/osgeolive) 
