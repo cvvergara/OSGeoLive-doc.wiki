@@ -16,8 +16,10 @@ Logs of documentation writing:
     * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-09-05.log
 - Conf.py and locales (1/2):
     * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-09-06.log
-- locales (2/2) and sphinx command
+- locales (2/2) 
    * next time 
+- sphinx commands / transifex
+
 ## Required softwares
 
 * CMake (>= 2.8)
@@ -615,11 +617,11 @@ There is a small [local CMakeLists.txt](https://github.com/cvvergara/OSGeoLive-d
 
 Locales are stocked in the (locales folder](https://github.com/cvvergara/OSGeoLive-doc/tree/cm_fix_header/locale). This folder is updated by 2 distinct processes:
 
-- first time, by sphinx, when building the strings to be translated (before pushing it to **Trasifex**)
+- first time, by sphinx, when building the strings to be translated (before pushing it to **Transifex**)
 - second time, when the translated strings are retrieved from [Transifex](https://www.transifex.com/osgeo/osgeolive) 
 
 Waiting for [issue #44](https://github.com/cvvergara/OSGeoLive-doc/issues/44) to be fixed.
 
 # Sphinx commands
 
-The [lines l.115 to l.156](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_header/doc/CMakeLists.txt#L115) are sphinx commands.
+The [lines l.115 to l.156](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_header/doc/CMakeLists.txt#L115) are sphinx commands. Those commands are used to communicate with the [Transifex plateform](https://www.transifex.com/osgeo/osgeolive).
