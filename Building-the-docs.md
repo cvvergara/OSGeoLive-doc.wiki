@@ -14,7 +14,7 @@ Logs of documentation writing:
     * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-24.log
 - Fixing issues:
     * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-09-05.log
-- Conf.py:
+- Conf.py and locales:
     * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-09-06.log
 
 ## Required softwares
@@ -38,7 +38,7 @@ sudo pip install sphinx
 
 ## Build commands
 
-### Simpliest build
+### Simplest build
 
 This build will only make the English version and will be faster so you can quickly visualize your changes.
 
@@ -612,7 +612,7 @@ There is a small [local CMakeLists.txt](https://github.com/cvvergara/OSGeoLive-d
 
 # Locales
 
-Locales are stocked in the (loales folder](https://github.com/cvvergara/OSGeoLive-doc/tree/cm_fix_header/locale). This folder is updated by 2 distincts processes:
+Locales are stocked in the (locales folder](https://github.com/cvvergara/OSGeoLive-doc/tree/cm_fix_header/locale). This folder is updated by 2 distinct processes:
 
 - first time, by sphinx, when building the strings to be translated (before pushing it to **Trasifex**)
 - second time, when the translated strings are retrieved from [Transifex](https://www.transifex.com/osgeo/osgeolive) 
