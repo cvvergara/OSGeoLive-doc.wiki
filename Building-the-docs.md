@@ -607,3 +607,5 @@ The original [conf.py](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_he
 
 # Theming
 Themes are stock in the `_theme` subdirectory, they are loaded by the line [L. 79 of CMakeLists.txt](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_header/doc/CMakeLists.txt#L79)
+
+There is a small [local CMakeLists.txt](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_header/doc/_themes/overview/CMakeLists.txt) for each theme. It is used to configure the language bar with the asked languages.
