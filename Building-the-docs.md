@@ -14,7 +14,8 @@ Logs of documentation writing:
     * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-08-24.log
 - Fixing issues:
     * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-09-05.log
-
+- Conf.py:
+    * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-09-06.log
 
 ## Required softwares
 
@@ -597,3 +598,9 @@ perl -pi -e "s/projects\/gvsigFOOOOOOOOOOOO/projects\/gvsig/" $(git ls-files)
 # Check and remove unused images
 
 When updating the docs, it can happen that some images are not removed. So the [remove_unsused_images.sh](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_header/bin/remove_unsused_images.sh) script check all the projects (current and retired).
+
+# conf.py
+
+Sphinx need a conf.py file with several data. With this project, it is built from [conf.py.in](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_header/doc/conf.py.in) where @var@ are modified with data from CMakeLists.txt.
+
+The original conf.py should be remove at the end of the project.
