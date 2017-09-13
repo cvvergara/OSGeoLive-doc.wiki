@@ -19,6 +19,7 @@ Logs of documentation writing:
 - locales (2/2) 
    * next time 
 - sphinx commands / transifex
+    * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-09-13.log
 
 ## Required softwares
 
