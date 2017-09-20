@@ -33,9 +33,13 @@ see the [locale command](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_
 
 
 ```bash
-
- 
 sphinx-intl update-txconfig-resources --pot-dir locales/pot --transifex-project-name test_osgeolive
- tx push -s
 
+```
+# Pushing to Transifex
+The configuration for Transifec (`.tx/config`) should have been done automaticly.
+So We only need to push the updates to the Transifex plateform
+
+```bash
+ tx push -s
 ```
