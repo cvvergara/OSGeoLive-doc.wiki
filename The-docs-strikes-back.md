@@ -33,7 +33,7 @@ see the [locale command](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_
 
 
 ```bash
-sphinx-intl update-txconfig-resources --pot-dir locales/pot --transifex-project-name test_osgeolive
+sphinx-intl update-txconfig-resources --pot-dir locales/pot --transifex-project-name osgeolive
 
 ```
 # Pushing to Transifex
