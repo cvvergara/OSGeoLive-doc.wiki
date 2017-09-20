@@ -27,24 +27,15 @@ The pot files are pushes to the repository (see this file for change it).
 
 
 # Updating the files
+When we build the `locale` with CMakeLists.txt, the gettext command is called, so all the po files are updated at the same time.
 
-If you now add *new strings* to excisting files
+see the [locale command](https://github.com/cvvergara/OSGeoLive-doc/blob/cm_fix_header/doc/CMakeLists.txt#L101)
+
 
 ```bash
 
- make gettext
- tx push -s
-
-```
-
-
-**BUT** if you add a **new** rst file or resource
-
-```bash
-
- make gettext
- ## 
- sphinx-intl update-txconfig-resources --pot-dir locale/pot --transifex-project-name test_osgeolive
+ 
+sphinx-intl update-txconfig-resources --pot-dir locales/pot --transifex-project-name test_osgeolive
  tx push -s
 
 ```
