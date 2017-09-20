@@ -43,7 +43,8 @@ If you now add *new strings* to excisting files
 ```bash
 
  make gettext
- sphinx-intl update-txconfig-resources --pot-dir build/en/gettext/ --transifex-project-name test_osgeolive
+ ## 
+ sphinx-intl update-txconfig-resources --pot-dir locale/pot --transifex-project-name test_osgeolive
  tx push -s
 
 ```
