@@ -46,6 +46,8 @@ So we only need to push the updates to the Transifex platform
 ```bash
  tx push -s
 ```
+It can be interesting to assign a category to freshly pushed resources, so you can sort them easily.
+
 # Rebuild the .pot files
 
 Make sure build directory is empty
