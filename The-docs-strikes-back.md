@@ -72,3 +72,8 @@ List a language's .po files for example spanish:
 ```bash
 ls -R locale/es
 ```
+Then to update Transifex:
+
+```bash
+ tx push -s
+```
