@@ -2,6 +2,9 @@ Part 2 of building the docs, this will be about .po files generation and the Tra
 
 # Logs
 * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-09-19.log
+* http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-09-26.log
+
+Inspiration : https://github.com/cvvergara/OSGeoLive-doc/tree/aurebesh/locale
 
 # Installing Transifex client
 
@@ -37,9 +40,35 @@ sphinx-intl update-txconfig-resources --pot-dir locales/pot --transifex-project-
 
 ```
 # Pushing to Transifex
-The configuration for Transifec (`.tx/config`) should have been done automaticly.
-So We only need to push the updates to the Transifex plateform
+The configuration for Transifex (`.tx/config`) should have been done automatically.
+So we only need to push the updates to the Transifex platform
 
 ```bash
  tx push -s
+```
+# Rebuild the .pot files
+
+Make sure build directory is empty
+```bash
+rm -rf build/*
+```
+
+Build the pot/po files
+```bash
+cd build
+cmake  -DLOCALE=ON ..
+make locale > locale_log.txt
+cd ..
+```
+
+List .pot files
+
+```bash
+ls -R locale/pot
+```
+
+List a language's .po files for example spanish:
+
+```bash
+ls -R locale/es
 ```
