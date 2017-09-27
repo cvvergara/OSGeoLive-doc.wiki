@@ -86,5 +86,16 @@ Then to update Transifex:
 Some files, like standards are kept but not upgraded. So there is no need to translate them.
 It is possible to lock them, in the Resource Settings and untick the option "Your translators can translate resource strings".
 
+## Translation priority
+This cna be set with the up ">" at the right of the resource.
+There is 3 possilities
+
+* Urgent : 2 red ">"
+* High : 1 yellow ">"
+* normal : 1 green "-"
+
+Put retired or non translated docs to normal. Osgeo-live related docs are set to "Urgent".
+
+
 
 
