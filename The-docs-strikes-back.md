@@ -3,6 +3,7 @@ Part 2 of building the docs, this will be about .po files generation and the Tra
 # Logs
 * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-09-19.log
 * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-09-26.log
+* http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-09-27.log
 
 Inspiration : https://github.com/cvvergara/OSGeoLive-doc/tree/aurebesh/locale
 
@@ -79,3 +80,11 @@ Then to update Transifex:
 ```bash
  tx push -s
 ```
+
+# Prioritizing the translations
+## locking older versions
+Some files, like standards are kept but not upgraded. So there is no need to translate them.
+It is possible to lock them, in the Resource Settings and untick the option "Your translators can translate resource strings".
+
+
+
