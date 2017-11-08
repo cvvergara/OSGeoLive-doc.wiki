@@ -45,7 +45,7 @@ Desktop GIS | Browser Facing GIS | Web Services | Data Stores | Navigation and M
 Used only for deprecated / removed projects and has the last version of OSGeoLive where it was available 
 
 ## One Liner
-One line description
+One line description that goes after the quickstart link in the Overview page
 
 ## OpenHub name 
 Are your project registered onto OpenHub ? Please provide your name here
