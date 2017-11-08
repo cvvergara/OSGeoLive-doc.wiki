@@ -4,7 +4,7 @@ aka **How to update a project in the documentation**
 This is the main point of entry of the docs. This where you can change several things:
 
 * document?
-* page/project name 
+* page/project name (slug)
 * version
 * Quickstart? : is there a quickstart ?
 * Overview? : is there an overview ?
@@ -19,13 +19,15 @@ This is the main point of entry of the docs. This where you can change several t
 ## document? : 
 Y if the project documentation should be build or not
 
-## page/project name
+## page/project name (slug)
 Page name used to construct logo-<page>.png <page>_screenshot.png <page>_overview.rst etc.
  
 Examples:
 - pgRouting is the real name of the project but the page name is pgrouting
 - User-friendly Desktop Internet GIS is the real name of the project but udig is the page name
    - udig_overview.rst udig_quickstart.rst logo-udig.png udig-screensot.png
+
+Page name can contains dashes, underscore, numbers or capital letters but no spaces.
 
 ## version
 Version of the project
