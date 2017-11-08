@@ -53,6 +53,13 @@ Are your project registered onto OpenHub ? Please provide your name here
 URL of the project
 
 ## kind
+How are you related to OSGeo ? Are you community ? In incubation or an OSGeo project ?
+Parameters:
+* OSGeo_community 
+* OSGeo_project 
+* OSGeo_incubation  
+* blank
+
 ## name
 Name of the project (unlike slug).
 
