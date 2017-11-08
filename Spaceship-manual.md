@@ -54,6 +54,9 @@ URL of the project
 
 ## kind
 ## name
+Name of the project (unlike slug).
+
+For example pgRouting (slug is `pgrouting`)
 
 ## files structure
 
