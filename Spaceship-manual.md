@@ -42,6 +42,7 @@ Is there an overview ?
 Desktop GIS | Browser Facing GIS | Web Services | Data Stores | Navigation and Maps | Spatial Tools | Domain Specific GIS | Data | Geospatial Libraries
 
 ## last
+Used only for deprecated / removed projects and has the last version of OSGeoLive where it was available 
 
 ## One Liner
 One line description
