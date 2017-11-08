@@ -3,9 +3,9 @@ aka **How to update a project in the documentation**
 # Update project_info.csv
 This is the main point of entry of the docs. This where you can change several things:
 
-* document? : Y if the project documentation should be build or not
-* page/project name : 
-* version : version of the project
+* document?
+* page/project name 
+* version
 * Quickstart? : is there a quickstart ?
 * Overview? : is there an overview ?
 * Classification : Desktop GIS | Browser Facing GIS | Web Services | Data Stores | Navigation and Maps | Spatial Tools | Domain Specific GIS | Data | Geospatial Libraries
@@ -16,13 +16,39 @@ This is the main point of entry of the docs. This where you can change several t
 * kind
 * name
 
+## document? : 
+Y if the project documentation should be build or not
+
 ## page/project name
 Page name used to construct logo-<page>.png <page>_screenshot.png <page>_overview.rst etc.
  
 Examples:
 - pgRouting is the real name of the project but the page name is pgrouting
--User-friendly Desktop Internet GIS is the real name of the project but udig is the page name
+- User-friendly Desktop Internet GIS is the real name of the project but udig is the page name
    - udig_overview.rst udig_quickstart.rst logo-udig.png udig-screensot.png
+
+## version
+Version of the project
+
+## Quickstart? 
+Is there a quickstart ?
+
+## Overview? 
+Is there an overview ?
+
+## Classification
+Desktop GIS | Browser Facing GIS | Web Services | Data Stores | Navigation and Maps | Spatial Tools | Domain Specific GIS | Data | Geospatial Libraries
+
+## last
+
+## One Liner : one line description
+
+## OpenHub name : are you registered to OpenHub ? Please provide your name here
+
+## URL : URL of the project
+## kind
+## name
+
 ## files structure
 
 # Update project logo
