@@ -54,6 +54,8 @@ URL of the project
 
 ## kind
 How are you related to OSGeo ? Are you community ? In incubation or an OSGeo project ?
+If yes, the corresponding logo will be added to your project pages under the project logo.
+
 Parameters:
 * OSGeo_community 
 * OSGeo_project 
