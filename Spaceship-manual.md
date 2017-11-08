@@ -1,18 +1,18 @@
 aka **How to update a project in the documentation**
 
 # Update project_info.csv
-This is the main point of entry of the docs. This where you can change several things:
+This is the main point of entry of the docs. This where you can change several things (described below):
 
 * document?
 * page/project name (slug)
 * version
-* Quickstart? : is there a quickstart ?
-* Overview? : is there an overview ?
-* Classification : Desktop GIS | Browser Facing GIS | Web Services | Data Stores | Navigation and Maps | Spatial Tools | Domain Specific GIS | Data | Geospatial Libraries
+* Quickstart? 
+* Overview? 
+* Classification 
 * last
-* One Liner : one line description
-* OpenHub name : are you registered to OpenHub ? Please provide your name here
-* URL : URL of the project
+* One Liner 
+* OpenHub name
+* URL 
 * kind
 * name
 
@@ -43,11 +43,15 @@ Desktop GIS | Browser Facing GIS | Web Services | Data Stores | Navigation and M
 
 ## last
 
-## One Liner : one line description
+## One Liner
+One line description
 
-## OpenHub name : are you registered to OpenHub ? Please provide your name here
+## OpenHub name 
+Are your project registered onto OpenHub ? Please provide your name here
 
-## URL : URL of the project
+## URL
+URL of the project
+
 ## kind
 ## name
 
