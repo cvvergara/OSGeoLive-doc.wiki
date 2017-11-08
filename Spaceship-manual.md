@@ -20,7 +20,7 @@ This is the main point of entry of the docs. This where you can change several t
 Y if the project documentation should be build or not
 
 ## page/project name (slug)
-Page name used to construct logo-<page>.png <page>_screenshot.png <page>_overview.rst etc.
+Page name used to construct logo-<slug>.png <slug>_screenshot.png <slug>_overview.rst etc.
  
 Examples:
 - pgRouting is the real name of the project but the page name is pgrouting
@@ -59,13 +59,13 @@ URL of the project
 
 # Update project logo
 Project screenshots are stock in the images folder following this path:
-  `images/projects/<project>/logo_<project>.png`
+  `images/projects/<slug>/logo_<slug>.png`
 
 So if you want to change your project screenshot, just change the file there and that's it. 
 
 # Update project screenshot
 Like logos, project screenshots are stock in the images folder following this path:
 
-  `images/projects/<project>/<project>_screenshot.png`
+  `images/projects/<slug>/<slug>_screenshot.png`
 
 So if you want to change your project screenshot, just change the file there and that's it. 
