@@ -22,4 +22,8 @@ This is the main point of entry of the docs. This where you can change several t
 When the docs are build, sphinx will be looking at one place for the logo  
 
 # Update project screenshot
-Y
+Project screenshots are stock in the images folder following this path:
+
+  `images/projects/<project>/<project>_screenshot.png`
+
+So if you want to change your project screenshot, just change the file there and that's it. 
