@@ -11,3 +11,14 @@ This is going to be the new way of working:
 
 and in the branch issue## is where you fix the issue
 and after fixing, you push and make a PR
+
+We can make the same for [trac](https://trac.osgeo.org/osgeo/report/10), if its a trac issue then:  trac#### where #### is the track number
+
+Please provide in the comments of the PR a link to the trac issue.
+
+This work-flow provides several things:
+- a standard naming on branches that are for fixing issues
+- some sense of order to the work
+- 
+Resources: 
+- http://nvie.com/posts/a-successful-git-branching-model/
