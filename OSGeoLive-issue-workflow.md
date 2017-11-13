@@ -3,6 +3,7 @@ By changing its documentation producing work-flow, the OSGeoLive team will also 
 
 This is going to be the new way of working:
 
+## Issue on github
 1) open an issue about the thing that is going to be fixed
 
 2) or the issue already exists
@@ -11,6 +12,8 @@ This is going to be the new way of working:
 
 and in the branch issue## is where you fix the issue
 and after fixing, you push and make a PR
+
+## Issues on [trac](https://trac.osgeo.org/osgeo/report/10)
 
 We can make the same for [trac](https://trac.osgeo.org/osgeo/report/10), if its a trac issue then:  trac#### where #### is the track number
 
