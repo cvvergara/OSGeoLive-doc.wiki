@@ -49,6 +49,13 @@ So we only need to push the updates to the Transifex platform
 ```
 It can be interesting to assign a category to freshly pushed resources, so you can sort them easily.
 
+## Auto Update
+Transifex can be configured to check files twice a day and update them. 
+Please see this link for more information about it:
+
+https://docs.transifex.com/projects/updating-content/#automatically-updating-source-files
+
+
 # Rebuild the .pot files
 
 Make sure build directory is empty
