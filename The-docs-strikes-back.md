@@ -1,4 +1,24 @@
 Part 2 of building the docs, this will be about .po files generation and the Transifex workflow.
+# Fixing errors
+## Mismatch error
+If you get a `Mismatch: both interpreted text role prefix and reference suffix.` error it might means that a string as prefix that is not recognized. 
+
+For example this english string:
+
+```
+Geospatial algorithms, including those from :doc:`JTS `, can be called through GeoServer's `WPS <http://www.opengeospatial.org/standards/wps>`__ interface. This includes the chaining of processes, and using rendering transformations to create powerful visualisations through the WMS interface.
+```
+
+is translated in French to:
+
+```
+Des algorithmes géospatiaux, incluant ceux venant de :doc:`JTS `, peuvent être appelés via l'interface :doc:`WPS <http://www.opengeospatial.org/standards/wps>`__ de GeoServer. Cela inclue le chaînage de traitements, et l'utilisation de transformations de rendu pour créer des visualisations puissantes via l'interface WMS.
+```
+
+Do you see the surplus `:doc:` ? 
+
+Yes right before WPS ! `:doc:` are use to link to document in the documentation, but it is a link to the WPS webpage. So sphinx doesn't find the `WPS <http://www.opengeospatial.org/standards/wps>` file and gives an error.
+
 
 # Logs
 * http://irclogs.geoapt.com/osgeolive/%23osgeolive.2017-09-19.log
