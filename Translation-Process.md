@@ -21,6 +21,11 @@ Translations to japanese are going to be used as examples along this wiki, I dec
 * [[Translations Which file is next]]
 * [[Translation Troubleshooting]]
 
+## Automaticly update source files in transifex
+
+
+https://docs.transifex.com/projects/updating-content/#automatically-updating-source-files
+
 # Main wiki page
  * [pgRouting Wiki](https://github.com/pgRouting/pgrouting/wiki)
 
