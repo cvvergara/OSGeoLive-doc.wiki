@@ -51,6 +51,11 @@ It can be interesting to assign a category to freshly pushed resources, so you c
 
 ## Auto Update
 Transifex can be configured to check files twice a day and update them. 
+
+You need to point for ressource to the corresponding .po file  in `locale/en/LC_MESSAGES`. When a a file is chnaged, please run `sphinx-intl update -d {SOURCE_DIR}/locale -l en` before pushing to Github.
+
+{SOURCE_DIR} stands for your OSGeoLive-docs folder into your computer.
+
 Please see this link for more information about it:
 
 https://docs.transifex.com/projects/updating-content/#automatically-updating-source-files
